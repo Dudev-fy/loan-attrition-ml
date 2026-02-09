@@ -1,0 +1,25 @@
+# Data (do NOT commit)
+data/raw/*
+data/processed/*
+
+# Models/artifacts (optional)
+models/
+*.pkl
+*.joblib
+
+# Jupyter
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Secrets
+kaggle.json
+.env
